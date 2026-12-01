@@ -1,1 +1,1 @@
-{"grid_ok": false, "manual_warned": false, "wait_soc": false, "eco": null, "charge_a": 80, "btn_msgs": [], "tg_offset": 875406709, "updated": "2026-12-01T06:01:25+02:00"}
+{"grid_ok": true, "manual_warned": false, "wait_soc": false, "eco": null, "charge_a": 80, "btn_msgs": [["317300041", 257], ["693765287", 258]], "tg_offset": 875406709, "updated": "2026-12-01T12:26:34+02:00"}
